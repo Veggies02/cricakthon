@@ -33,6 +33,11 @@ const DraggablePlayer = ({ player }) => {
                             <span key={i} className="material-symbols-outlined text-[12px] text-yellow-500" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
                         ))}
                     </div>
+                    {player.stats && (
+                        <p className="text-[10px] text-slate-500 mt-1.5 font-medium leading-tight line-clamp-2">
+                            {player.stats}
+                        </p>
+                    )}
                 </div>
             </div>
         </motion.div>
@@ -51,16 +56,16 @@ const DroppablePitch = ({ draftedPlayers, removePlayer }) => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className={`col-span-1 md:col-span-6 h-full min-h-[500px] relative pitch-grid border-2 rounded-3xl overflow-hidden bg-white/40 shadow-inner transition-colors ${isOver ? 'border-red-400 bg-red-50/20' : 'border-slate-200'}`}
+            className={`col-span-1 md:col-span-6 h-full min-h-[500px] relative pitch-lawn border-4 rounded-3xl overflow-hidden shadow-inner transition-all ${isOver ? 'border-green-300 ring-4 ring-green-300/50 scale-[1.01]' : 'border-green-600/50'}`}
         >
             <div className="absolute inset-0 scanline"></div>
             
             {/* Render Drafted Players in a grid or flex */}
             <div className="absolute inset-0 p-8 flex flex-wrap content-start gap-4 z-10 overflow-y-auto scrollbar-hide">
                 {draftedPlayers.length === 0 && (
-                    <div className="w-full h-full flex flex-col items-center justify-center text-slate-400 opacity-50">
-                        <span className="material-symbols-outlined text-6xl mb-4">sports_cricket</span>
-                        <p className="font-bold uppercase tracking-widest text-sm">Drag Players Here</p>
+                    <div className="w-full h-full flex flex-col items-center justify-center text-white/60">
+                        <span className="material-symbols-outlined text-6xl mb-4 drop-shadow-md">sports_cricket</span>
+                        <p className="font-bold uppercase tracking-widest text-sm drop-shadow-md">Drag Players Here</p>
                     </div>
                 )}
                 {draftedPlayers.map(player => (

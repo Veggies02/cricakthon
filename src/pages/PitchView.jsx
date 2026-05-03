@@ -113,11 +113,22 @@ const PitchView = () => {
                                 </p>
                             </motion.div>
                             
-                            <motion.div whileHover={{ scale: 1.02 }} className="p-4 bg-white/60 rounded-xl border border-slate-200 shadow-sm">
-                                <p className="text-[10px] font-bold text-slate-500 uppercase mb-2">Squad Insight #02</p>
-                                <p className="text-sm font-medium text-slate-700 leading-relaxed">
-                                    {bats.length < 3 ? "Need more top-order batsmen for stability." : "Top order looks solid."}
-                                </p>
+                            <motion.div whileHover={{ scale: 1.02 }} className="p-4 bg-white/60 rounded-xl border border-slate-200 shadow-sm flex flex-col">
+                                <div className="mb-2">
+                                    <p className="text-[10px] font-bold text-slate-500 uppercase mb-1">Squad Insight #02</p>
+                                    <p className="text-sm font-medium text-slate-700 leading-relaxed">
+                                        {bats.length < 3 ? "Need more top-order batsmen for stability." : "Top order looks solid."}
+                                    </p>
+                                </div>
+                                <div className="pt-2 border-t border-slate-200">
+                                    <p className="text-[10px] font-bold text-red-500 uppercase mb-1 flex items-center gap-1">
+                                        <span className="material-symbols-outlined text-[12px]">warning</span>
+                                        Critical Weakness
+                                    </p>
+                                    <p className="text-sm font-medium text-slate-700 leading-relaxed">
+                                        {bwls.length < 4 ? "Death bowling economy is highly vulnerable. Missing a pace specialist." : "Spin attack lacks left-arm orthodox variety in middle overs."}
+                                    </p>
+                                </div>
                             </motion.div>
                             
                             <motion.div whileHover={{ scale: 1.02 }} className="p-4 bg-white/60 rounded-xl border border-slate-200 shadow-sm">

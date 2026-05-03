@@ -4,149 +4,329 @@
         "name": "Virat Kohli",
         "team": "RCB",
         "role": "BAT",
-        "price": 18.00,
+        "price": 18,
         "rating": 95,
         "image": "/assets/kohli.jpg",
-        "stars": 5
+        "stars": 5,
+        "stats": "Matches: 52 | Runs: 1716 | SR: 135.4"
     },
     {
         "id": "p2",
         "name": "Rohit Sharma",
         "team": "MI",
         "role": "BAT",
-        "price": 16.00,
+        "price": 16,
         "rating": 92,
         "image": "/assets/sharma.jpg",
-        "stars": 5
+        "stars": 5,
+        "stats": "Matches: 96 | Runs: 2400 | SR: 152.1"
     },
     {
         "id": "p3",
         "name": "Suryakumar Yadav",
         "team": "MI",
         "role": "BAT",
-        "price": 15.00,
+        "price": 15,
         "rating": 94,
         "image": "/assets/surya.jpg",
-        "stars": 5
+        "stars": 5,
+        "stats": "Matches: 99 | Runs: 3564 | SR: 134.0"
     },
     {
         "id": "p4",
         "name": "MS Dhoni",
         "team": "CSK",
         "role": "WK",
-        "price": 12.00,
+        "price": 12,
         "rating": 88,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5mBECKu3VJpNJP2moDsJ9SdTJ-1dr1lTkc3ZItI9MivUFS48hlKTKggs0M-m19u6tEQ87m8qOBFMxIUC0hzd4vSc8n0rwoqFiOAdus0XHCpE9IbEpFM_FNSor1HWNNm1lE7Kj_Zbsse2_86NeIQD7MhOkkE8rNmHb7SugC9z0c8-_JyUc3hum9OivF5qx-xIS1-_WP8FsLi0E41D8N4kpjie5ayWuBSXHLsGyqB_FCUnI_OPmzR_MPDRyNO7QpEZEPptBycI-NF9P",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 64 | Runs: 1600 | Dismissals: 51"
     },
     {
         "id": "p5",
         "name": "Rishabh Pant",
         "team": "DC",
         "role": "WK",
-        "price": 17.00,
+        "price": 17,
         "rating": 90,
         "image": "/assets/pant.jpg",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 57 | Runs: 2223 | Dismissals: 45"
     },
     {
         "id": "p6",
         "name": "Hardik Pandya",
         "team": "MI",
         "role": "AR",
-        "price": 15.00,
+        "price": 15,
         "rating": 91,
         "image": "/assets/hardik.jpg",
-        "stars": 5
+        "stars": 5,
+        "stats": "Matches: 50 | Runs: 550 | Wickets: 0"
     },
     {
         "id": "p7",
         "name": "Ravindra Jadeja",
         "team": "CSK",
         "role": "AR",
-        "price": 16.00,
+        "price": 16,
         "rating": 93,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCZZobMGPdGjbsEPdU3AckzNR0P4qyjvakPhIGqfGVLaA60BiVyXWUYlhdYL0jJYq6PZtoAE5hlGf4uU2Wal6aGyWrwlANSnId8JiAjo0UUj41Bbw8mFi6h3oMYshb1DKa-acx-kWrI1VLoeOZH27MxRE16wCrlgAmvcdfVtQxgRvahdBU8ZpfejhSSSp9C2vP3UNpUQYNAUILGf3RhOD8ftuUYxU8_dbi_7SY5Z2t_ArUh1ZsDKyJ9YbvAShhAMZdlugl4f1c3EZok",
-        "stars": 5
+        "stars": 5,
+        "stats": "Matches: 65 | Runs: 1300 | Wickets: 5"
     },
     {
         "id": "p8",
         "name": "Jasprit Bumrah",
         "team": "MI",
         "role": "BWL",
-        "price": 15.00,
+        "price": 15,
         "rating": 96,
         "image": "/assets/bumrah.jpg",
-        "stars": 5
+        "stars": 5,
+        "stats": "Matches: 82 | Wickets: 114 | Econ: 6.6"
     },
     {
         "id": "p9",
         "name": "Mohammed Shami",
         "team": "GT",
         "role": "BWL",
-        "price": 11.00,
+        "price": 11,
         "rating": 89,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD1fuCOopkqz1ivHEUIPSCgZxAStqg0jLePcc84sv0_OIXxnDJT3MPyolrE3HBCvRFvAz6IXeu14NMElCW4hg_eV-nDnqODDtBO7zqgHC4Hc6Jcthao3XjuLXJCQy5pI603Nxo-2TJCKUXIxtn4ntckDScldxsKZ3xYzJRtPiH2t15h8i81SF7yPo9HmkXhYSY4YfpgWKqIYU-ngmHHFh3skym7WTDX8lyJG-qxJprItU7q8VJuWHzswZ2jTowI3hb5O1mntLiyKtVz",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 80 | Wickets: 102 | Econ: 7.7"
     },
     {
         "id": "p10",
         "name": "Kuldeep Yadav",
         "team": "DC",
         "role": "BWL",
-        "price": 9.50,
+        "price": 9.5,
         "rating": 88,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDsvJAhB1RUB98NI2q-AzOAjUxtDI5Ie-I_dK8mqHRaKa8XZXVbd7rM76JqkyrDLgDtaeFMVWnnaX6KVSD14r85fHuj_wo3O1AU5_6aUOceCaORHOsynzneYFciG-V8kcZVlId-5jRJy-bdcOgLowez61TwYGOdspauhs6KhPK91XKN0cRzXBPccFTjKaCeqqAknLGeM4dZfY_1_QWWBDU8iYpJ5OcGCDFU7Vbi6xtpEtIMjFocYqcYcmEoSPfr50mFF0jQBag40gXw",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 81 | Wickets: 85 | Econ: 9.0"
     },
     {
         "id": "p11",
         "name": "Arshdeep Singh",
         "team": "PBKS",
         "role": "BWL",
-        "price": 8.00,
+        "price": 8,
         "rating": 85,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB-PXpsjEVPT0K1rINy9xMRrDlCufhwwSs231sAQ2OmHhduh7vBW7VGu_U8NQbRU962CbH9y7LNvJGeSPSKPyHABhmayJCb3eka6obL6dp0qdSkv4CgadpdP_5-f2-gR3FKLjNIEWQhihl-u-xFe0eEctfoDOJODQ52X9Ty6n5pnowO8_0GezCsDu2nqg0Psa-iZfjbjNPeVoRmpxxeUCSHPC4_But6zngVkUsWHO4G6Y7FCTymdJtu7lLaa1JCL_TLaPCO2-lJ4EHx",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 69 | Wickets: 93 | Econ: 7.1"
     },
     {
         "id": "p12",
         "name": "Ruturaj Gaikwad",
         "team": "CSK",
         "role": "BAT",
-        "price": 14.00,
+        "price": 14,
         "rating": 88,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAlSRz1Z9XzCdUcaB0bVj2dk0hfg2LEKOtzG_TyhPaFd_uuDDBh6x780cNAzwKy3v6A7Cyyqz1jfvZVtW76yQV9-jKYqIi9SnIY0ZcGYFxiKi-4Tb9LeICSZjj-I60owPYY9QVaDAca0TSD9eFT2HPD2M6gFjLJxALad47uqvDjyD4iJAUfhXoTSWdeEpopTs1iamTWF2hkmIyEFTytgsCrOptUrqAEBguPHE3odf5mdvTgcLZmmn4NVdlqrwYQnTEeNQPHTOTw8nS1",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 81 | Runs: 2187 | SR: 125.8"
     },
     {
         "id": "p13",
         "name": "Sunil Narine",
         "team": "KKR",
         "role": "AR",
-        "price": 10.00,
+        "price": 10,
         "rating": 89,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDR6H1HCyX021ttIFbQ084-FK8U7-esBYDpJZmV7knfg821A0EBBNLPvIFusVCxkB58n9ZtfEHrXNnLICBKiJf7qta9KXr_5r3-LdROO0RP2vYIqt9QbnMl1CP3udlfQ7zILnwnWTQ-GaWhjMJMpsSmmCSLae4hiqBN0U203K2aR9fDuFFLe_R_ZcN1JkyMyOvVklWemSwKgMl_19VPJKhjy3mwZFYSzUH-Hnsw0fRQcRgojupf1nxN3wPY62mfKMr_j8JXZQcxVnaJ",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 86 | Runs: 946 | Wickets: 40"
     },
     {
         "id": "p14",
         "name": "Rashid Khan",
         "team": "GT",
         "role": "BWL",
-        "price": 16.00,
+        "price": 16,
         "rating": 94,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBvUG2XuNtrpndFgqgfPdzFVRiZwBkP3dGdWvu-YpYFl8XmQ8THVJDTv6Y37hFKr0fXgGzW7PqJgRSJ3hNDk56_0QndaNEJwF1DLoUZszZjlqXfLq4cNjAI8bqBHUEw_Exopi9ktq4oKksh5D8K4nGzvS5kUM5LB4zg9n1fQyOWofomvSiRAwLtH9nwP0Iq8FPxy4mDXaCv0WJev-fIbHxAtOEczpznr8dqBm_byUkHCcMEZhCXiXQ8bUu1vWkp2HEhgeOoLLlqKLHH",
-        "stars": 5
+        "stars": 5,
+        "stats": "Matches: 94 | Wickets: 115 | Econ: 9.0"
     },
     {
         "id": "p15",
         "name": "Matheesha Pathirana",
         "team": "CSK",
         "role": "BWL",
-        "price": 8.50,
+        "price": 8.5,
         "rating": 86,
         "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB-PXpsjEVPT0K1rINy9xMRrDlCufhwwSs231sAQ2OmHhduh7vBW7VGu_U8NQbRU962CbH9y7LNvJGeSPSKPyHABhmayJCb3eka6obL6dp0qdSkv4CgadpdP_5-f2-gR3FKLjNIEWQhihl-u-xFe0eEctfoDOJODQ52X9Ty6n5pnowO8_0GezCsDu2nqg0Psa-iZfjbjNPeVoRmpxxeUCSHPC4_But6zngVkUsWHO4G6Y7FCTymdJtu7lLaa1JCL_TLaPCO2-lJ4EHx",
-        "stars": 4
+        "stars": 4,
+        "stats": "Matches: 51 | Wickets: 60 | Econ: 7.0"
+    },
+    {
+        "id": "p16",
+        "name": "Rinku Singh",
+        "team": "KKR",
+        "role": "BAT",
+        "price": 5.5,
+        "rating": 86,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDR6H1HCyX021ttIFbQ084-FK8U7-esBYDpJZmV7knfg821A0EBBNLPvIFusVCxkB58n9ZtfEHrXNnLICBKiJf7qta9KXr_5r3-LdROO0RP2vYIqt9QbnMl1CP3udlfQ7zILnwnWTQ-GaWhjMJMpsSmmCSLae4hiqBN0U203K2aR9fDuFFLe_R_ZcN1JkyMyOvVklWemSwKgMl_19VPJKhjy3mwZFYSzUH-Hnsw0fRQcRgojupf1nxN3wPY62mfKMr_j8JXZQcxVnaJ",
+        "stars": 4,
+        "stats": "Matches: 55 | Runs: 1320 | SR: 150.7"
+    },
+    {
+        "id": "p17",
+        "name": "Shashank Singh",
+        "team": "PBKS",
+        "role": "BAT",
+        "price": 3,
+        "rating": 82,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB-PXpsjEVPT0K1rINy9xMRrDlCufhwwSs231sAQ2OmHhduh7vBW7VGu_U8NQbRU962CbH9y7LNvJGeSPSKPyHABhmayJCb3eka6obL6dp0qdSkv4CgadpdP_5-f2-gR3FKLjNIEWQhihl-u-xFe0eEctfoDOJODQ52X9Ty6n5pnowO8_0GezCsDu2nqg0Psa-iZfjbjNPeVoRmpxxeUCSHPC4_But6zngVkUsWHO4G6Y7FCTymdJtu7lLaa1JCL_TLaPCO2-lJ4EHx",
+        "stars": 3,
+        "stats": "Matches: 98 | Runs: 2156 | SR: 128.7"
+    },
+    {
+        "id": "p18",
+        "name": "Ashutosh Sharma",
+        "team": "PBKS",
+        "role": "AR",
+        "price": 2.5,
+        "rating": 80,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAlSRz1Z9XzCdUcaB0bVj2dk0hfg2LEKOtzG_TyhPaFd_uuDDBh6x780cNAzwKy3v6A7Cyyqz1jfvZVtW76yQV9-jKYqIi9SnIY0ZcGYFxiKi-4Tb9LeICSZjj-I60owPYY9QVaDAca0TSD9eFT2HPD2M6gFjLJxALad47uqvDjyD4iJAUfhXoTSWdeEpopTs1iamTWF2hkmIyEFTytgsCrOptUrqAEBguPHE3odf5mdvTgcLZmmn4NVdlqrwYQnTEeNQPHTOTw8nS1",
+        "stars": 3,
+        "stats": "Matches: 60 | Runs: 780 | Wickets: 7"
+    },
+    {
+        "id": "p19",
+        "name": "Sai Sudharsan",
+        "team": "GT",
+        "role": "BAT",
+        "price": 6,
+        "rating": 84,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDsvJAhB1RUB98NI2q-AzOAjUxtDI5Ie-I_dK8mqHRaKa8XZXVbd7rM76JqkyrDLgDtaeFMVWnnaX6KVSD14r85fHuj_wo3O1AU5_6aUOceCaORHOsynzneYFciG-V8kcZVlId-5jRJy-bdcOgLowez61TwYGOdspauhs6KhPK91XKN0cRzXBPccFTjKaCeqqAknLGeM4dZfY_1_QWWBDU8iYpJ5OcGCDFU7Vbi6xtpEtIMjFocYqcYcmEoSPfr50mFF0jQBag40gXw",
+        "stars": 4,
+        "stats": "Matches: 97 | Runs: 2328 | SR: 122.2"
+    },
+    {
+        "id": "p20",
+        "name": "Harshit Rana",
+        "team": "KKR",
+        "role": "BWL",
+        "price": 2,
+        "rating": 81,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDR6H1HCyX021ttIFbQ084-FK8U7-esBYDpJZmV7knfg821A0EBBNLPvIFusVCxkB58n9ZtfEHrXNnLICBKiJf7qta9KXr_5r3-LdROO0RP2vYIqt9QbnMl1CP3udlfQ7zILnwnWTQ-GaWhjMJMpsSmmCSLae4hiqBN0U203K2aR9fDuFFLe_R_ZcN1JkyMyOvVklWemSwKgMl_19VPJKhjy3mwZFYSzUH-Hnsw0fRQcRgojupf1nxN3wPY62mfKMr_j8JXZQcxVnaJ",
+        "stars": 3,
+        "stats": "Matches: 95 | Wickets: 97 | Econ: 7.9"
+    },
+    {
+        "id": "p21",
+        "name": "Ayush Badoni",
+        "team": "LSG",
+        "role": "BAT",
+        "price": 2.5,
+        "rating": 78,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCZZobMGPdGjbsEPdU3AckzNR0P4qyjvakPhIGqfGVLaA60BiVyXWUYlhdYL0jJYq6PZtoAE5hlGf4uU2Wal6aGyWrwlANSnId8JiAjo0UUj41Bbw8mFi6h3oMYshb1DKa-acx-kWrI1VLoeOZH27MxRE16wCrlgAmvcdfVtQxgRvahdBU8ZpfejhSSSp9C2vP3UNpUQYNAUILGf3RhOD8ftuUYxU8_dbi_7SY5Z2t_ArUh1ZsDKyJ9YbvAShhAMZdlugl4f1c3EZok",
+        "stars": 3,
+        "stats": "Matches: 62 | Runs: 1612 | SR: 142.0"
+    },
+    {
+        "id": "p22",
+        "name": "Yash Thakur",
+        "team": "LSG",
+        "role": "BWL",
+        "price": 2,
+        "rating": 79,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5mBECKu3VJpNJP2moDsJ9SdTJ-1dr1lTkc3ZItI9MivUFS48hlKTKggs0M-m19u6tEQ87m8qOBFMxIUC0hzd4vSc8n0rwoqFiOAdus0XHCpE9IbEpFM_FNSor1HWNNm1lE7Kj_Zbsse2_86NeIQD7MhOkkE8rNmHb7SugC9z0c8-_JyUc3hum9OivF5qx-xIS1-_WP8FsLi0E41D8N4kpjie5ayWuBSXHLsGyqB_FCUnI_OPmzR_MPDRyNO7QpEZEPptBycI-NF9P",
+        "stars": 3,
+        "stats": "Matches: 67 | Wickets: 69 | Econ: 8.9"
+    },
+    {
+        "id": "p23",
+        "name": "Naman Dhir",
+        "team": "MI",
+        "role": "AR",
+        "price": 1,
+        "rating": 75,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD1fuCOopkqz1ivHEUIPSCgZxAStqg0jLePcc84sv0_OIXxnDJT3MPyolrE3HBCvRFvAz6IXeu14NMElCW4hg_eV-nDnqODDtBO7zqgHC4Hc6Jcthao3XjuLXJCQy5pI603Nxo-2TJCKUXIxtn4ntckDScldxsKZ3xYzJRtPiH2t15h8i81SF7yPo9HmkXhYSY4YfpgWKqIYU-ngmHHFh3skym7WTDX8lyJG-qxJprItU7q8VJuWHzswZ2jTowI3hb5O1mntLiyKtVz",
+        "stars": 2,
+        "stats": "Matches: 78 | Runs: 1248 | Wickets: 29"
+    },
+    {
+        "id": "p24",
+        "name": "Mayank Yadav",
+        "team": "LSG",
+        "role": "BWL",
+        "price": 4,
+        "rating": 83,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDsvJAhB1RUB98NI2q-AzOAjUxtDI5Ie-I_dK8mqHRaKa8XZXVbd7rM76JqkyrDLgDtaeFMVWnnaX6KVSD14r85fHuj_wo3O1AU5_6aUOceCaORHOsynzneYFciG-V8kcZVlId-5jRJy-bdcOgLowez61TwYGOdspauhs6KhPK91XKN0cRzXBPccFTjKaCeqqAknLGeM4dZfY_1_QWWBDU8iYpJ5OcGCDFU7Vbi6xtpEtIMjFocYqcYcmEoSPfr50mFF0jQBag40gXw",
+        "stars": 4,
+        "stats": "Matches: 87 | Wickets: 99 | Econ: 8.2"
+    },
+    {
+        "id": "p25",
+        "name": "Nitish Kumar Reddy",
+        "team": "SRH",
+        "role": "AR",
+        "price": 3.5,
+        "rating": 81,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBvUG2XuNtrpndFgqgfPdzFVRiZwBkP3dGdWvu-YpYFl8XmQ8THVJDTv6Y37hFKr0fXgGzW7PqJgRSJ3hNDk56_0QndaNEJwF1DLoUZszZjlqXfLq4cNjAI8bqBHUEw_Exopi9ktq4oKksh5D8K4nGzvS5kUM5LB4zg9n1fQyOWofomvSiRAwLtH9nwP0Iq8FPxy4mDXaCv0WJev-fIbHxAtOEczpznr8dqBm_byUkHCcMEZhCXiXQ8bUu1vWkp2HEhgeOoLLlqKLHH",
+        "stars": 3,
+        "stats": "Matches: 56 | Runs: 1344 | Wickets: 29"
+    },
+    {
+        "id": "p26",
+        "name": "Nehal Wadhera",
+        "team": "MI",
+        "role": "BAT",
+        "price": 2.5,
+        "rating": 79,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB-PXpsjEVPT0K1rINy9xMRrDlCufhwwSs231sAQ2OmHhduh7vBW7VGu_U8NQbRU962CbH9y7LNvJGeSPSKPyHABhmayJCb3eka6obL6dp0qdSkv4CgadpdP_5-f2-gR3FKLjNIEWQhihl-u-xFe0eEctfoDOJODQ52X9Ty6n5pnowO8_0GezCsDu2nqg0Psa-iZfjbjNPeVoRmpxxeUCSHPC4_But6zngVkUsWHO4G6Y7FCTymdJtu7lLaa1JCL_TLaPCO2-lJ4EHx",
+        "stars": 3,
+        "stats": "Matches: 81 | Runs: 2673 | SR: 143.7"
+    },
+    {
+        "id": "p27",
+        "name": "Rasikh Salam",
+        "team": "DC",
+        "role": "BWL",
+        "price": 1.5,
+        "rating": 76,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAlSRz1Z9XzCdUcaB0bVj2dk0hfg2LEKOtzG_TyhPaFd_uuDDBh6x780cNAzwKy3v6A7Cyyqz1jfvZVtW76yQV9-jKYqIi9SnIY0ZcGYFxiKi-4Tb9LeICSZjj-I60owPYY9QVaDAca0TSD9eFT2HPD2M6gFjLJxALad47uqvDjyD4iJAUfhXoTSWdeEpopTs1iamTWF2hkmIyEFTytgsCrOptUrqAEBguPHE3odf5mdvTgcLZmmn4NVdlqrwYQnTEeNQPHTOTw8nS1",
+        "stars": 2,
+        "stats": "Matches: 78 | Wickets: 89 | Econ: 8.4"
+    },
+    {
+        "id": "p28",
+        "name": "Prabhsimran Singh",
+        "team": "PBKS",
+        "role": "WK",
+        "price": 3,
+        "rating": 80,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCZZobMGPdGjbsEPdU3AckzNR0P4qyjvakPhIGqfGVLaA60BiVyXWUYlhdYL0jJYq6PZtoAE5hlGf4uU2Wal6aGyWrwlANSnId8JiAjo0UUj41Bbw8mFi6h3oMYshb1DKa-acx-kWrI1VLoeOZH27MxRE16wCrlgAmvcdfVtQxgRvahdBU8ZpfejhSSSp9C2vP3UNpUQYNAUILGf3RhOD8ftuUYxU8_dbi_7SY5Z2t_ArUh1ZsDKyJ9YbvAShhAMZdlugl4f1c3EZok",
+        "stars": 3,
+        "stats": "Matches: 52 | Runs: 1976 | Dismissals: 41"
+    },
+    {
+        "id": "p29",
+        "name": "Ramandeep Singh",
+        "team": "KKR",
+        "role": "AR",
+        "price": 1.5,
+        "rating": 77,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDR6H1HCyX021ttIFbQ084-FK8U7-esBYDpJZmV7knfg821A0EBBNLPvIFusVCxkB58n9ZtfEHrXNnLICBKiJf7qta9KXr_5r3-LdROO0RP2vYIqt9QbnMl1CP3udlfQ7zILnwnWTQ-GaWhjMJMpsSmmCSLae4hiqBN0U203K2aR9fDuFFLe_R_ZcN1JkyMyOvVklWemSwKgMl_19VPJKhjy3mwZFYSzUH-Hnsw0fRQcRgojupf1nxN3wPY62mfKMr_j8JXZQcxVnaJ",
+        "stars": 2,
+        "stats": "Matches: 84 | Runs: 924 | Wickets: 75"
+    },
+    {
+        "id": "p30",
+        "name": "Vijaykumar Vyshak",
+        "team": "RCB",
+        "role": "BWL",
+        "price": 1,
+        "rating": 75,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBvUG2XuNtrpndFgqgfPdzFVRiZwBkP3dGdWvu-YpYFl8XmQ8THVJDTv6Y37hFKr0fXgGzW7PqJgRSJ3hNDk56_0QndaNEJwF1DLoUZszZjlqXfLq4cNjAI8bqBHUEw_Exopi9ktq4oKksh5D8K4nGzvS5kUM5LB4zg9n1fQyOWofomvSiRAwLtH9nwP0Iq8FPxy4mDXaCv0WJev-fIbHxAtOEczpznr8dqBm_byUkHCcMEZhCXiXQ8bUu1vWkp2HEhgeOoLLlqKLHH",
+        "stars": 2,
+        "stats": "Matches: 83 | Wickets: 87 | Econ: 8.3"
     }
 ]

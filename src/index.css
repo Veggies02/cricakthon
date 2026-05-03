@@ -14,9 +14,16 @@
       backdrop-filter: blur(20px);
       border: 1px solid #E2E8F0;
   }
-  .pitch-grid {
-      background-image: radial-gradient(circle at 2px 2px, #e2e8f0 1px, transparent 0);
-      background-size: 40px 40px;
+  .pitch-lawn {
+      background-color: #22c55e;
+      background-image: repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 40px,
+          rgba(0, 0, 0, 0.08) 40px,
+          rgba(0, 0, 0, 0.08) 80px
+      );
+      box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.2);
   }
   .scanline {
     background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0), rgba(220,38,38,0.2), rgba(255,255,255,0), rgba(255,255,255,0));
@@ -31,6 +38,26 @@
     -ms-overflow-style: none;
     scrollbar-width: none;
   }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+.mask-linear-fade {
+  mask-image: linear-gradient(to right, black 80%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, black 80%, transparent 100%);
 }
 
 .material-symbols-outlined {
